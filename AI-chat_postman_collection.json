@@ -1,0 +1,64 @@
+{
+	"info": {
+		"_postman_id": "04ef9c2d-e608-4686-93f1-7df5d0c1bea0",
+		"name": "AI-chat",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "42651768"
+	},
+	"item": [
+		{
+			"name": "chat",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"userId\": 1,\n  \"messages\": [\n    { \"role\": \"user\", \"content\": \"Salom\" },\n    { \"role\": \"assistant\", \"content\": \"Salom! Qanday yordam bera olaman?\" },\n    { \"role\": \"user\", \"content\": \"Aslida sen kimsan?\" }\n  ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:4000/chat",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4000",
+					"path": [
+						"chat"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get-history",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:4000/chat/history?userId=1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4000",
+					"path": [
+						"chat",
+						"history"
+					],
+					"query": [
+						{
+							"key": "userId",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
